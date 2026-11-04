@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "APK Lab",
+    "description": "Adds a left-sidebar entry that scans the workspace for APK/XAPK/APKS files, generates the first mt_apk_workspace_open call for the selected one, and appends the analysis record to apk-lab-notes.md inside the workspace."
+  }
+}

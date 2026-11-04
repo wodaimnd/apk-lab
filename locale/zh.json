@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "APK 靶场",
+    "description": "在左侧栏加入入口：扫描工作区内的 APK/XAPK/APKS，为选中文件生成第一条 mt_apk_workspace_open 调用，并把分析记录追加到工作区内的 apk-lab-notes.md。"
+  }
+}

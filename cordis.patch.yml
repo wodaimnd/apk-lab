@@ -1,0 +1,4 @@
+# @local/apk-lab — one Host row (scan + note route); the sidebar entry and the panel live in the Client half.
+- insert:
+    - id: apk-lab
+      name: '@local/apk-lab'
