@@ -2,7 +2,7 @@
 
 Left-sidebar panel for the APK lab: scans the workspace for APKs, builds the first mt MCP call, and appends the analysis record to a note file in the workspace.
 
-![version](https://img.shields.io/badge/version-1.0.0-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![DSH Web UI](https://img.shields.io/badge/DSH-Web%20UI-8b5cf6)
+![version](https://img.shields.io/badge/version-1.0.1-blue) ![license](https://img.shields.io/badge/license-MIT-green) ![DSH Web UI](https://img.shields.io/badge/DSH-Web%20UI-8b5cf6)
 
 ## 功能特性 / Features
 
